@@ -1,0 +1,61 @@
+scheme_code,scheme_name,category,sub_category,risk_level,return_1y,return_3y,return_5y,expense_ratio,aum_cr,rating,fund_age_years,fund_manager
+119612,HDFC Top 100 Fund,Equity,Large Cap,Very High,14.5,18.2,13.8,1.1,24000.0,4,12.5,Rahul Baijal
+103004,SBI Bluechip Fund,Equity,Large Cap,Very High,13.8,16.5,12.9,0.85,38000.0,3,14.0,Sohini Andani
+120716,ICICI Prudential Bluechip Fund,Equity,Large Cap,Very High,15.2,19.1,14.2,0.9,41000.0,5,13.5,Anish Tawakley
+112090,Mirae Asset Large Cap Fund,Equity,Large Cap,Very High,13.5,17.0,13.1,0.55,34000.0,4,11.0,Gaurav Misra
+100346,Axis Bluechip Fund,Equity,Large Cap,Very High,9.5,12.1,11.2,0.62,28000.0,2,10.5,N.S. Gopalkrishnan
+118671,Nippon India Small Cap Fund,Equity,Small Cap,Very High,28.5,34.2,24.5,0.72,45000.0,5,11.2,Samir Rachh
+125497,HDFC Small Cap Fund,Equity,Small Cap,Very High,24.1,29.8,20.2,0.82,22000.0,4,10.8,Chirag Setalvad
+119598,SBI Small Cap Fund,Equity,Small Cap,Very High,21.3,26.4,21.8,0.69,20000.0,4,12.2,R. Srinivasan
+148464,Axis Small Cap Fund,Equity,Small Cap,Very High,19.8,24.5,19.5,0.53,18000.0,4,9.8,Mayank Hyatt
+145322,Quant Small Cap Fund,Equity,Small Cap,Very High,35.2,40.5,29.2,0.77,15000.0,5,8.5,Sandeep Tandon
+119775,HDFC Mid-Cap Opportunities Fund,Equity,Mid Cap,Very High,22.4,27.2,18.9,0.87,52000.0,5,13.0,Chirag Setalvad
+103021,SBI Magnum Midcap Fund,Equity,Mid Cap,Very High,20.1,25.4,18.1,0.95,13000.0,4,11.5,Bhavin Vithlani
+148918,Axis Midcap Fund,Equity,Mid Cap,Very High,16.5,21.0,16.8,0.54,21000.0,3,10.2,Shreyash Devalkar
+112211,Mirae Asset Midcap Fund,Equity,Mid Cap,Very High,19.5,24.8,17.5,0.61,12000.0,4,8.2,Ankit Jain
+120586,Kotak Emerging Equity Fund,Equity,Mid Cap,Very High,21.0,26.1,19.2,0.45,36000.0,4,12.8,Pankaj Tibrewal
+122639,Parag Parikh Flexi Cap Fund,Equity,Flexi Cap,Very High,21.5,23.4,20.8,0.62,54000.0,5,10.5,Rajeev Thakkar
+145115,Quant Active Fund,Equity,Flexi Cap,Very High,24.8,29.5,23.2,0.75,9500.0,4,9.0,Sandeep Tandon
+102143,UTI Flexi Cap Fund,Equity,Flexi Cap,Very High,11.2,13.5,12.8,0.92,25000.0,3,12.0,Ajay Tyagi
+119819,HDFC ELSS Tax saver,Equity,ELSS,Very High,16.2,20.1,14.5,1.2,11000.0,3,15.0,Roshi Jain
+103173,SBI Long Term Equity Fund,Equity,ELSS,Very High,18.5,22.3,15.2,0.98,16000.0,4,18.2,Dinesh Balachandran
+120684,UTI Nifty 50 Index Fund,Index,Nifty 50 Index,Very High,12.8,14.5,13.2,0.18,14000.0,4,8.5,Sharwan Kumar Goyal
+119697,HDFC Index Fund Nifty 50 Plan,Index,Nifty 50 Index,Very High,12.7,14.4,13.1,0.2,11000.0,4,11.2,Nirman Morakhia
+103135,SBI Nifty Index Fund,Index,Nifty 50 Index,Very High,12.6,14.3,13.0,0.17,6500.0,3,10.0,Harsh Sethi
+120687,UTI Nifty Next 50 Index Fund,Index,Nifty Next 50 Index,Very High,15.5,17.8,12.8,0.32,4200.0,3,6.5,Sharwan Kumar Goyal
+103003,SBI Equity Hybrid Fund,Hybrid,Aggressive Hybrid,Very High,13.2,14.8,12.5,0.82,59000.0,3,15.5,R. Srinivasan
+119800,HDFC Balanced Advantage Fund,Hybrid,Balanced Advantage,Very High,18.2,19.5,15.1,0.78,76000.0,5,20.0,Gopal Agrawal
+120244,ICICI Prudential Balanced Advantage Fund,Hybrid,Balanced Advantage,High,14.1,15.2,12.9,0.9,48000.0,4,14.2,Sankaran Naren
+100257,Axis Balanced Advantage Fund,Hybrid,Balanced Advantage,High,11.8,12.5,11.0,0.72,8500.0,3,6.2,Anupam Tiwari
+128830,ICICI Prudential Multi Asset Allocation Fund,Hybrid,Multi Asset Allocation,High,19.5,21.2,16.8,0.85,32000.0,5,18.0,Sankaran Naren
+141830,SBI Multi Asset Allocation Fund,Hybrid,Multi Asset Allocation,High,15.2,16.8,13.5,0.79,12000.0,4,9.5,Gaurav Mehta
+119561,HDFC Liquid Fund,Debt,Liquid,Low to Moderate,6.8,5.8,5.5,0.2,52000.0,4,18.0,Anupam Joshi
+102919,SBI Liquid Fund,Debt,Liquid,Low to Moderate,6.7,5.7,5.4,0.18,62000.0,4,19.5,Sandesh Ghogle
+120539,ICICI Prudential Liquid Fund,Debt,Liquid,Low to Moderate,6.8,5.8,5.5,0.22,45000.0,4,17.8,Ritesh Lunawat
+119741,HDFC Corporate Bond Fund,Debt,Corporate Bond,Moderate,7.5,6.8,7.2,0.35,26000.0,4,12.2,Anupam Joshi
+103099,SBI Corporate Bond Fund,Debt,Corporate Bond,Moderate,7.3,6.5,6.9,0.32,18000.0,3,11.0,Rajeev Radhakrishnan
+120505,ICICI Prudential Corporate Bond Fund,Debt,Corporate Bond,Moderate,7.6,6.9,7.3,0.33,22000.0,4,13.5,Anuj Tagra
+119550,HDFC Gilt Fund,Debt,Gilt,Moderate to High,8.2,6.2,7.8,0.45,2800.0,3,14.5,Anil Bamboli
+102967,SBI Gilt Fund,Debt,Gilt,Moderate to High,7.9,6.0,7.5,0.42,4200.0,4,15.0,Rajeev Radhakrishnan
+119777,HDFC Dynamic Debt Fund,Debt,Dynamic Bond,Moderate to High,8.0,7.1,7.5,0.6,1900.0,3,16.0,Anil Bamboli
+121962,UTI Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,13.04,13.89,12.52,0.13,30383.1,4,11.8,Harsha Upadhyaya
+118431,Axis Gilt Fund,Debt,Gilt,Moderate to High,9.08,6.51,7.03,0.46,10579.0,3,9.0,Anupam Tiwari
+108792,UTI Nifty Next 50 Index Plan,Index,Nifty Next 50 Index,Very High,13.63,14.15,12.79,0.1,33814.3,4,7.4,Shreyash Devalkar
+144974,SBI Nifty Next 50 Index Plan,Index,Nifty Next 50 Index,Very High,14.41,13.69,12.94,0.25,6481.1,3,6.0,R. Srinivasan
+112185,Quant Gilt Fund,Debt,Gilt,Moderate,7.9,5.76,6.91,0.63,33801.3,4,7.0,Sankaran Naren
+103561,Quant Aggressive Hybrid Fund,Hybrid,Aggressive Hybrid,Very High,9.09,13.41,13.9,1.02,12867.1,3,13.5,Neelesh Surana
+105056,SBI Elss Fund,Equity,Elss,Very High,16.03,18.63,15.53,1.39,13711.0,5,13.3,Shreyash Devalkar
+148702,Tata Multi Asset Allocation Fund,Hybrid,Multi Asset Allocation,Very High,21.43,13.16,11.9,0.68,31403.8,3,10.2,R. Srinivasan
+116198,Axis Multi Asset Allocation Fund,Hybrid,Multi Asset Allocation,High,12.85,12.16,12.79,1.26,10496.4,3,14.2,Sandeep Tandon
+155016,UTI Liquid Fund,Debt,Liquid,Low to Moderate,6.93,5.87,5.24,0.15,11015.0,3,9.9,Shreyash Devalkar
+150859,Parag Parikh Small Cap Fund,Equity,Small Cap,Very High,25.3,39.85,20.42,0.6,15948.5,4,10.5,Sohini Andani
+140545,Kotak Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,12.8,14.56,12.75,0.24,22356.8,4,5.0,Sankaran Naren
+102911,Quant Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,14.21,14.64,13.0,0.17,3818.1,5,8.4,Sohini Andani
+121918,SBI Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,12.13,14.78,13.35,0.16,30768.2,3,11.3,Sandeep Tandon
+115151,Nippon India Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,12.18,14.1,12.42,0.2,29709.8,4,8.4,Sankaran Naren
+138360,Parag Parikh Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,13.69,14.63,13.72,0.21,23390.8,2,5.8,Rajeev Thakkar
+133986,SBI Dynamic Bond Fund,Debt,Dynamic Bond,Moderate to High,7.8,6.31,7.01,0.6,23187.6,4,5.0,Anupam Tiwari
+105895,Mirae Asset Balanced Advantage Fund,Hybrid,Balanced Advantage,Very High,10.22,15.63,12.59,0.94,22274.3,4,9.5,Sankaran Naren
+143525,Axis Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,15.28,14.18,13.0,0.18,13270.5,2,14.2,Sankaran Naren
+136631,HDFC Nifty 50 Index Plan,Index,Nifty 50 Index,Very High,12.71,13.58,13.07,0.27,7707.7,4,7.9,Rajeev Thakkar
+105801,Tata Large Cap Fund,Equity,Large Cap,Very High,15.16,17.84,12.41,1.05,28423.0,4,13.5,Sohini Andani

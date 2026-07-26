@@ -1,13 +1,11 @@
-# Mutual Fund Analysis Dashboard
+# InvestiSphere: Mutual Fund Analytics & Portfolio Optimizer
 
-This project presents a Mutual Fund Analysis using Python, Power BI, and Jupyter Notebook.
-
-![Dashboard](https://github.com/niravtrivedi23/mutual-fund-analysis-Dashboard-Python-PowerBI/blob/main/Mutual%20Fund%20Dashboard%20.png?raw=true)
+An interactive financial engineering and machine learning platform built in Python. InvestiSphere enables users to dynamically screen mutual funds, build optimal portfolios using Modern Portfolio Theory (Markowitz Efficient Frontier), cluster schemes via K-Means, and forecast historical Net Asset Value (NAV) values using Exponential Smoothing models.
 
 ## 🔗 Project Files:
-- [Jupyter Notebook](https://github.com/niravtrivedi23/mutual-fund-analysis-Dashboard-Python-PowerBI/blob/main/Mutual%20Fund%20Analysis.ipynb)
-- [Power BI File](https://github.com/niravtrivedi23/mutual-fund-analysis-Dashboard-Python-PowerBI/blob/main/Mutual%20Fund%20Dashboard.pbix)
-- [Dashboard Image](https://github.com/niravtrivedi23/mutual-fund-analysis-Dashboard-Python-PowerBI/blob/main/Mutual%20Fund%20Dashboard%20.png)
+- **Jupyter Notebook**: [mutual_fund_analysis.ipynb](mutual_fund_analysis.ipynb)
+- **Web App Code**: [app.py](app.py)
+- **Mathematical Models**: [src/](src/)
 
 ## 📈 Keywords:
-`Mutual Fund`, `Python`, `Power BI`, `Investment Dashboard`, `Data Analysis`, `Portfolio Insights`
+`Mutual Funds`, `Python`, `Streamlit`, `Modern Portfolio Theory`, `Efficient Frontier`, `K-Means Clustering`, `Unsupervised Machine Learning`, `Time-Series Forecasting`, `Double Exponential Smoothing`, `Financial Engineering`, `Interactive Data Science Dashboard`
