@@ -2,9 +2,9 @@
 
 **InvestiSphere** is a premium, cloud-deployable Data Science & Financial Engineering portfolio application built using Python. It transforms raw mutual fund datasets and live AMFI APIs into an interactive web dashboard for fund screening, unsupervised machine learning clustering, Modern Portfolio Theory (MPT) asset allocation, and time-series forecasting.
 
-🔗 **Jupyter Notebook**: [mutual_fund_analysis.ipynb](file:///Users/harshbhardwaj/Downloads/mutual-fund-analysis-Dashboard-Python-PowerBI/mutual_fund_analysis.ipynb)  
-📂 **Core Code Directory**: [src/](file:///Users/harshbhardwaj/Downloads/mutual-fund-analysis-Dashboard-Python-PowerBI/src/)  
-🖥️ **Streamlit App Entrypoint**: [app.py](file:///Users/harshbhardwaj/Downloads/mutual-fund-analysis-Dashboard-Python-PowerBI/app.py)
+🔗 **Jupyter Notebook**: [mutual_fund_analysis.ipynb](mutual_fund_analysis.ipynb)  
+📂 **Core Code Directory**: [src/](src/)  
+🖥️ **Streamlit App Entrypoint**: [app.py](app.py)
 
 ---
 
@@ -139,4 +139,4 @@ Streamlit Community Cloud allows you to host Python dashboards for free directly
 ---
 
 ## 🤝 Feedback & Contributions
-If you find this project helpful for your recruiter showcase or portfolio, feel free to fork, explore, and leave suggestions! Let's connect on [LinkedIn](https://www.linkedin.com/in/trivedi-nirav-a1760424b).
+If you find this project helpful for your recruiter showcase or portfolio, feel free to fork, explore, and leave suggestions! Let's connect on [LinkedIn](https://linkedin.com/in/harsh-bhardwaj) or drop an email at **hbhardwaj283@gmail.com**.
